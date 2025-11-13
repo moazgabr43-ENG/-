@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تحميل الملفات</title>
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+      background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+      text-align: center;
+      padding: 50px;
+      direction: rtl;
+    }
+    h1 {
+      color: #0d47a1;
+      margin-bottom: 40px;
+    }
+    .btn {
+      display: block;
+      width: 250px;
+      margin: 20px auto;
+      padding: 15px;
+      font-size: 18px;
+      color: white;
+      background-color: #1976d2;
+      border: none;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background-color: #0d47a1;
+    }
+  </style>
+</head>
+<body>
+  <h1>اختر الملف الذي تريد تحميله</h1>
+
+  <a class="btn" href="https://drive.google.com/file/d/14gR9fHQZa-DoroajNbb1yvrwzkqe9YSf/view?usp=drive_link" target="_blank">📄 تحميل العقود</a>
+
+  <a class="btn" href="https://drive.google.com/file/d/1QuULRhp5tRm4qLEfGamTdQXTixYFbDZK/view?usp=drive_link" target="_blank">📑 تحميل نموذج العقد</a>
+
+</body>
+</html>
